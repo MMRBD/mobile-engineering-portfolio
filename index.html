@@ -13,26 +13,53 @@
   <header class="shell top">
     <a class="wordmark" href="./">Moklesur Rahman</a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
   <main id="main">
-    <section class="shell hero" aria-labelledby="intro">
+    <section class="shell hero" id="about" aria-labelledby="intro">
       <div>
-        <p class="eyebrow">Mobile software engineer · Dhaka, Bangladesh</p>
+        <p class="eyebrow">About me · Dhaka, Bangladesh</p>
         <h1 id="intro">Moklesur<br>Rahman<span>.</span></h1>
-        <p class="intro">I build Android and cross-platform apps for mapping, navigation, field sales, and customer service.</p>
+        <p class="hero-role">Mobile Software Engineer</p>
+        <p class="intro">I build native Android and cross-platform apps with Kotlin, Flutter, and Compose Multiplatform. At Barikoi Technologies, I work on navigation, maps, and field operations.</p>
         <div class="actions">
           <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="https://github.com/MMRBD">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/MMRBD">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="stack" aria-label="Mobile development specialties">
-        <div><span>Native Android</span><strong>Kotlin +<br>Jetpack Compose</strong></div>
-        <div><span>Cross-platform</span><strong>Flutter + Dart</strong></div>
-        <div><span>Shared mobile UI</span><strong>Kotlin + Compose<br>Multiplatform</strong></div>
+      <figure class="portrait">
+        <img src="portrait.jpg" alt="Moklesur Rahman" width="460" height="460">
+      </figure>
+    </section>
+    <section class="light" id="skills">
+      <div class="shell section">
+        <h2>Skills</h2>
+        <div class="skills">
+          <article><h3>Native Android</h3><ul><li>Kotlin</li><li>Jetpack Compose</li><li>Coroutines</li><li>Flow</li></ul></article>
+          <article><h3>Cross-platform</h3><ul><li>Flutter</li><li>Dart</li><li>Kotlin Multiplatform</li><li>Compose Multiplatform</li></ul></article>
+          <article><h3>Architecture</h3><ul><li>MVVM</li><li>MVI</li><li>Hilt</li><li>Koin</li><li>Unit testing</li></ul></article>
+          <article><h3>Maps and data</h3><ul><li>MapLibre</li><li>Ktor</li><li>Room</li><li>Firebase</li><li>REST APIs</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section class="shell section" id="experience">
+      <h2>Experience</h2>
+      <div class="role">
+        <p class="eyebrow">Jan 2024 – Present</p>
+        <div><h3>Software Engineer</h3><p class="company">Barikoi Technologies Ltd. · Dhaka, Bangladesh</p><ul><li>Contribute to Pykars, a Compose Multiplatform app for field sales and retail operations.</li><li>Develop MapLibre mapping, location, and navigation features for Barikoi Maps.</li><li>Maintain field verification and survey apps, resolving defects and improving stability.</li></ul></div>
+      </div>
+      <div class="role">
+        <p class="eyebrow">Dec 2022 – Dec 2023</p>
+        <div><h3>Senior Android Developer</h3><p class="company">Vegans Solutions S.R.L. · Vicenza, Italy</p><ul><li>Built Jetpack Compose features for expense and loan management and healthcare test scheduling.</li><li>Integrated Stripe, configured white-label product flavors, and wrote unit tests.</li></ul></div>
+      </div>
+      <div class="role">
+        <p class="eyebrow">Sep 2019 – Nov 2022</p>
+        <div><h3>Mobile Application Developer</h3><p class="company">Big M Resources Limited · Dhaka, Bangladesh</p><ul><li>Built university Android apps with invoice payments, wallet recharge, and QR-based exam attendance.</li><li>Delivered four Flutter apps for customer support and field engineering workflows.</li></ul></div>
       </div>
     </section>
     <section class="light" id="work">
@@ -60,22 +87,7 @@
         </div>
       </div>
     </section>
-    <section class="shell section" id="experience">
-      <h2>Experience</h2>
-      <div class="role">
-        <p class="eyebrow">Jan 2024 – Present</p>
-        <div><h3>Software Engineer</h3><p class="company">Barikoi Technologies Ltd.</p><p>Develop and maintain native Android and Kotlin Multiplatform apps for mapping, field verification, and sales operations.</p></div>
-      </div>
-      <div class="role">
-        <p class="eyebrow">Dec 2022 – Dec 2023</p>
-        <div><h3>Senior Android Developer</h3><p class="company">Vegans Solutions S.R.L.</p><p>Built Kotlin and Jetpack Compose features for finance and healthcare apps, integrated Stripe, and configured white-label releases.</p></div>
-      </div>
-      <div class="role">
-        <p class="eyebrow">Sep 2019 – Nov 2022</p>
-        <div><h3>Mobile Application Developer</h3><p class="company">Big M Resources Limited</p><p>Built university Android apps with invoice payments and QR-based exam attendance, and delivered Flutter apps for customer and field service.</p></div>
-      </div>
-    </section>
-    <section class="light" id="code">
+    <section id="code">
       <div class="shell section">
         <h2>Public repositories</h2>
         <ul class="repos">
@@ -86,10 +98,12 @@
       </div>
     </section>
   </main>
-  <footer class="shell section contact" id="contact">
+  <footer class="light contact" id="contact">
+    <div class="shell section">
     <h2>Contact</h2>
     <p>For mobile engineering opportunities, reach me on LinkedIn.</p>
     <a class="button" href="https://www.linkedin.com/in/moklesur/">Connect on LinkedIn ↗</a>
+    </div>
   </footer>
 </body>
 </html>
