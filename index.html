@@ -11,8 +11,9 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="shell top">
-    <a class="wordmark" href="./">Moklesur Rahman</a>
+    <a class="wordmark" href="./" aria-label="Moklesur Rahman, home">MR<span>.</span></a>
     <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
@@ -21,15 +22,15 @@
     </nav>
   </header>
   <main id="main">
-    <section class="shell hero" aria-labelledby="intro">
-      <div>
-        <p class="eyebrow">Mobile engineering · Dhaka, Bangladesh</p>
+    <section class="shell hero" id="home" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow">Dhaka, Bangladesh</p>
         <h1 id="intro">Moklesur Rahman<span>.</span></h1>
         <p class="hero-role">Mobile Software Engineer</p>
         <p class="intro">Android, Flutter, and Kotlin Multiplatform development for mapping, navigation, and field operations.</p>
         <div class="actions">
           <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a href="https://github.com/MMRBD">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/MMRBD">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -49,16 +50,29 @@
     <section class="light" id="skills">
       <div class="shell section">
         <h2>Skills</h2>
-        <div class="skills">
-          <article><h3>Native Android</h3><ul><li>Kotlin</li><li>Jetpack Compose</li><li>Coroutines</li><li>Flow</li></ul></article>
-          <article><h3>Cross-platform</h3><ul><li>Flutter</li><li>Dart</li><li>Kotlin Multiplatform</li><li>Compose Multiplatform</li></ul></article>
-          <article><h3>Architecture</h3><ul><li>MVVM</li><li>MVI</li><li>Hilt</li><li>Koin</li><li>Unit testing</li></ul></article>
-          <article><h3>Maps and data</h3><ul><li>MapLibre</li><li>Ktor</li><li>Room</li><li>Firebase</li><li>REST APIs</li></ul></article>
-        </div>
+        <ul class="skills">
+          <li><img src="icons/android-original.svg" alt="" width="34" height="34" loading="lazy"><span>Android</span></li>
+          <li><img src="icons/kotlin-original.svg" alt="" width="34" height="34" loading="lazy"><span>Kotlin</span></li>
+          <li><img src="icons/jetpackcompose-original.svg" alt="" width="34" height="34" loading="lazy"><span>Jetpack Compose</span></li>
+          <li><img src="icons/flutter-original.svg" alt="" width="34" height="34" loading="lazy"><span>Flutter</span></li>
+          <li><img src="icons/dart-original.svg" alt="" width="34" height="34" loading="lazy"><span>Dart</span></li>
+          <li><img src="icons/kotlin-original.svg" alt="" width="34" height="34" loading="lazy"><span>Kotlin Multiplatform</span></li>
+          <li><img src="icons/jetpackcompose-original.svg" alt="" width="34" height="34" loading="lazy"><span>Compose Multiplatform</span></li>
+          <li><img src="icons/swift-original.svg" alt="" width="34" height="34" loading="lazy"><span>Swift</span></li>
+          <li><img src="icons/firebase-original.svg" alt="" width="34" height="34" loading="lazy"><span>Firebase</span></li>
+          <li><img src="icons/git-original.svg" alt="" width="34" height="34" loading="lazy"><span>Git</span></li>
+          <li><span class="skill-mark" aria-hidden="true">ML</span><span>MapLibre</span></li>
+          <li><span class="skill-mark" aria-hidden="true">KT</span><span>Ktor</span></li>
+          <li><span class="skill-mark" aria-hidden="true">CO</span><span>Coroutines</span></li>
+          <li><span class="skill-mark" aria-hidden="true">RM</span><span>Room</span></li>
+          <li><span class="skill-mark" aria-hidden="true">HI</span><span>Hilt</span></li>
+          <li><span class="skill-mark" aria-hidden="true">UT</span><span>Unit testing</span></li>
+        </ul>
       </div>
     </section>
     <section class="shell section" id="experience">
       <h2>Experience</h2>
+      <div class="timeline">
       <div class="role">
         <p class="eyebrow">Jan 2024 – Present</p>
         <div><h3>Software Engineer</h3><p class="company">Barikoi Technologies Ltd. · Dhaka, Bangladesh</p><ul><li>Contribute to Pykars, a Compose Multiplatform app for field sales and retail operations.</li><li>Develop MapLibre mapping, location, and navigation features for Barikoi Maps.</li><li>Maintain field verification and survey apps, resolving defects and improving stability.</li></ul></div>
@@ -70,6 +84,7 @@
       <div class="role">
         <p class="eyebrow">Sep 2019 – Nov 2022</p>
         <div><h3>Mobile Application Developer</h3><p class="company">Big M Resources Limited · Dhaka, Bangladesh</p><ul><li>Built university Android apps with invoice payments, wallet recharge, and QR-based exam attendance.</li><li>Delivered four Flutter apps for customer support and field engineering workflows.</li></ul></div>
+      </div>
       </div>
     </section>
     <section class="light" id="work">
@@ -100,7 +115,7 @@
     <section id="code">
       <div class="shell section">
         <h2>Public repositories</h2>
-        <ul class="repos">
+        <ul class="repos projects">
           <li><a href="https://github.com/MMRBD/StarWarExplorer">StarWarExplorer ↗</a><p>Kotlin Android demo focused on maintainable, testable architecture.</p></li>
           <li><a href="https://github.com/MMRBD/mvvm_flutter_with_provider">Flutter MVVM with Provider ↗</a><p>Dart sample demonstrating MVVM and Provider state management.</p></li>
           <li><a href="https://github.com/MMRBD/mobile-app-asset-generator">AppIcon Studio ↗</a><p>Browser tool for generating Android and iOS app assets.</p></li>
@@ -110,9 +125,12 @@
   </main>
   <footer class="light contact" id="contact">
     <div class="shell section">
-    <h2>Contact</h2>
-    <p>For mobile engineering opportunities, reach me on LinkedIn.</p>
-    <a class="button" href="https://www.linkedin.com/in/moklesur/">Connect on LinkedIn ↗</a>
+      <h2>Get in touch</h2>
+      <p>For mobile engineering opportunities, send me a message on LinkedIn.</p>
+      <div class="actions">
+        <a class="button" href="https://www.linkedin.com/in/moklesur/">LinkedIn ↗</a>
+        <a class="button secondary" href="https://github.com/MMRBD">GitHub ↗</a>
+      </div>
     </div>
   </footer>
 </body>
