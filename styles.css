@@ -101,3 +101,62 @@ section[id], footer[id] { scroll-margin-top: 6.5rem; }
   .skills { grid-template-columns: 1fr; }
   nav { gap: .5rem .9rem; }
 }
+
+/* Keep the long-form profile on a continuous dark canvas. */
+:root {
+  --bg: #101322;
+  --ink: #f0f2fa;
+  --muted: #bac4db;
+  --accent: #a7ddff;
+  --line: #343c56;
+  --panel: #191f34;
+}
+html { scroll-behavior: smooth; }
+.top {
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(12px);
+}
+.hero {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(5rem, 12vw, 10rem);
+  border-bottom: 1px solid var(--line);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 8% 0 0;
+  z-index: -1;
+  background: radial-gradient(ellipse at 72% 42%, #26345d 0, transparent 61%),
+              radial-gradient(ellipse at 93% 65%, #2a2144 0, transparent 51%);
+  pointer-events: none;
+}
+h1 { font-size: clamp(2.75rem, 8.3vw, 7rem); }
+.intro { max-width: 47ch; }
+h2 { text-align: center; margin-bottom: clamp(1.8rem, 5vw, 3.4rem); }
+.about { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: clamp(1.5rem, 6vw, 5rem); align-items: center; max-width: 61rem; margin-inline: auto; }
+.portrait { justify-self: center; width: min(100%, 18rem); background: var(--panel); box-shadow: .55rem .55rem 0 #283451; }
+.about-copy p { color: var(--muted); margin-top: 1rem; }
+.light { color-scheme: dark; color: var(--ink); background: #13182a; border-block: 1px solid var(--line); }
+.light .eyebrow { color: var(--accent); }
+.skills { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.skills article, .project { background: var(--panel); border: 1px solid var(--line); }
+.skills article h3 { font-size: 1.35rem; }
+.skills li { background: #252e48; color: var(--ink); }
+.project { border-top: .2rem solid #82a9d6; }
+.project p:not(.eyebrow) { color: var(--muted); }
+.button:hover, .contact .button:hover { background: #d4eeff; }
+.contact { text-align: center; }
+.contact p { color: var(--muted); }
+.contact .button { background: var(--accent); color: var(--bg); }
+.contact .button:focus-visible { outline-color: var(--accent); }
+@media (max-width: 58rem) {
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 36rem) {
+  .about, .skills { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
